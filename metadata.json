@@ -1,0 +1,7 @@
+{
+  "name": "Mecano Pro CI",
+  "description": "Assistant diagnostic automobile rapide pour les mécaniciens de Côte d'Ivoire. Diagnostic terrain sans valise, mode voix en temps réel et astuces locales.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
